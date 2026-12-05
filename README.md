@@ -1,6 +1,6 @@
 # Full-Stack Developer & DevOps Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/rizwan-systemutvecklare)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/rizwan-agentic-engineer)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-orange?logo=github)](https://github.com/rizvawn)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:rizvawn@gmail.com)
 
@@ -108,7 +108,7 @@ YH exam (400 YH points): Swedish .NET development, C#, web/backend, databases, a
 Reach out to discuss projects, collaboration, or learning:
 
 - 📧 Email: [rizvawn@gmail.com](mailto:rizvawn@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/rizwan-systemutvecklare)
+- 💼 [LinkedIn](https://www.linkedin.com/in/rizwan-agentic-engineer)
 
 ---
 
